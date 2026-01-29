@@ -1,0 +1,11 @@
+app: GitOpsApp
+version: 1.0.0
+env: dev
+
+compute:
+  replicas: 1
+  shape: VM.Standard.A1.Flex
+
+deploy:
+  image: nginx:1.25
+  port: 80
